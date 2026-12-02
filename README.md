@@ -45,7 +45,7 @@ module tff (
     end
 endmodule
 
-```
+
 ## Testbench Program
 module tb5;
     reg  clk, rst, D, T;
@@ -181,6 +181,7 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1920" height="1080" alt="Screenshot 2026-11-19 155452" src="https://github.com/user-attachments/assets/205fc333-de50-4ad2-9fe2-a5428a6d86d9" />
 
 
 ## Viva-Voce Questions
