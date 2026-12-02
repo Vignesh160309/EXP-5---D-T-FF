@@ -171,7 +171,6 @@ In DVE:
 The waveform should agree with the truth table.
 
 ## Expected Result
-<img width="1920" height="1080" alt="Screenshot 2026-11-19 155452" src="https://github.com/user-attachments/assets/86853945-aab4-4381-9573-09a626c6e1ba" />
 
 The D Flip-Flop and T Flip-Flop were realized using Verilog HDL:
 
